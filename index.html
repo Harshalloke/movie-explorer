@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CineScope — Discover Movies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/styles.css" />
+</head>
+<body>
+  <!-- Projector Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__bg"></div>
+    <div class="preloader__grain"></div>
+
+    <div class="preloader__stage">
+      <!-- “reels” -->
+      <div class="reel reel--left"></div>
+      <div class="reel reel--right"></div>
+
+      <!-- countdown disc -->
+      <div class="countdown">
+        <div class="countdown__ring"></div>
+        <div class="countdown__num" aria-hidden="true"></div>
+        <div class="countdown__crosshair"></div>
+      </div>
+
+      <!-- light flicker overlay -->
+      <div class="flicker"></div>
+    </div>
+  </div>
+
+  <header id="app-header"></header>
+  <main id="app-root" role="main" aria-live="polite"></main>
+  <footer class="site-footer">
+    <p>Built using OMDB API </p>
+  </footer>
+
+  <script type="module" src="./scripts/app.js"></script>
+</body>
+
+</html>

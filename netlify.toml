@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+# Single Page App support — ensures hash router never 404s
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
